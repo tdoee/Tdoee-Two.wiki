@@ -12,3 +12,7 @@ Promover el desarrollo humano, facilitando e impulsando comportamientos colabora
 
 Creemos que vivir en un mundo mejor sí es posible, donde todos los seres humanos puedan alcanzar la realización personal y ser felices, en armonía con los demás y con la naturaleza. Nos mueve la convicción de que necesitamos relaciones económicas e interpersonales que pongan en el centro el bienestar de todos, pasando del salvajismo individual y la hipercompetencia, a una sociedad de colaboración, responsabilidad, respeto y consciencia, generando paz social y verdadera abundancia.
 
+## Filosofía de equipo
+
+No es un trabajo, es una misión.
+
